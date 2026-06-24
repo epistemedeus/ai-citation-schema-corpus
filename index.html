@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What structured data do the med-spa pages AI assistants surface actually have? (2026 data)</title>
+<meta name="description" content="Open data, June 2026: of 61 reachable med-spa pages that surface for high-intent searches across 8 US metros, 77% have JSON-LD but only 8% have FAQPage, 2% Review, and 11% Service markup. CC-BY." />
+<link rel="canonical" href="https://epistemedeus.github.io/ai-citation-schema-corpus/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="The med-spa AI-citation schema gap (2026 open data)" />
+<meta property="og:description" content="Of the med-spa pages that surface for high-intent searches, 77% have JSON-LD but only 8% have FAQPage, 2% Review, 11% Service. Open dataset, CC-BY." />
+<style>
+  body{max-width:48rem;margin:0 auto;padding:2.5rem 1.25rem;font:17px/1.6 system-ui,sans-serif;color:#1a1a1a;background:#f4f1ea}
+  a{color:#9e3b2e} h1{font-size:1.9rem;line-height:1.12;letter-spacing:-.02em}
+  .lede{font-size:1.18rem;color:#333;background:#f8f5ee;border-left:4px solid #9e3b2e;border-radius:8px;padding:1rem 1.1rem}
+  table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.95rem}
+  th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid #c9c4b8} td.n{font-family:ui-monospace,monospace;text-align:right}
+  .muted{color:#55524c;font-size:.92rem} code{background:#f8f5ee;border:1px solid #c9c4b8;border-radius:5px;padding:.1rem .35rem}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Dataset","name":"AI-Citation Schema Corpus — med spas 2026-W26","description":"Structured-data (JSON-LD) prevalence among the 61 reachable med-spa / aesthetic-clinic pages that surface for high-intent queries across 8 US metros.","creator":{"@type":"Organization","name":"SameDayDesk","url":"https://samedaydesk.com/"},"datePublished":"2026-06-24","license":"https://creativecommons.org/licenses/by/4.0/","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://github.com/epistemedeus/ai-citation-schema-corpus/blob/master/med-spas-2026-W26-sites.csv"}],"variableMeasured":["% any JSON-LD","% LocalBusiness","% FAQPage","% Review","% Service","% priceRange"]},
+ {"@type":"FAQPage","mainEntity":[
+   {"@type":"Question","name":"What structured data do the med-spa pages AI assistants surface actually have?","acceptedAnswer":{"@type":"Answer","text":"In June 2026, of 61 reachable med-spa pages that surface for high-intent searches across 8 US metros, 77% carry some JSON-LD and 59% mark up LocalBusiness, but only 8% have FAQPage, 2% have Review, 11% have Service, and 25% have priceRange markup — the answer-rich fields AI assistants use to quote a business are almost universally missing."}},
+   {"@type":"Question","name":"How do I make my page eligible to be cited?","acceptedAnswer":{"@type":"Answer","text":"Add the missing markup: a LocalBusiness block plus Service+priceRange, FAQPage, and real Review/AggregateRating. Check your site free with npx github:epistemedeus/ai-readiness, or generate a complete paste-ready bundle at samedaydesk.com."}}
+ ]}
+]}
+</script>
+</head>
+<body>
+<h1>What structured data do the med-spa pages AI assistants surface actually have?</h1>
+<p class="lede">In June 2026, of <strong>61 reachable med-spa pages</strong> that surface for high-intent searches across 8 US metros, 77% carry some JSON-LD and 59% mark up <code>LocalBusiness</code> — but only <strong>8% have <code>FAQPage</code>, 2% have <code>Review</code>, and 11% have <code>Service</code></strong> markup. The answer-rich fields AI assistants use to <em>quote</em> a business are almost universally missing.</p>
+
+<table>
+<thead><tr><th>Structured-data signal</th><th>Have it</th></tr></thead>
+<tbody>
+<tr><td>Any JSON-LD</td><td class="n">77%</td></tr>
+<tr><td>LocalBusiness / MedicalBusiness</td><td class="n">59%</td></tr>
+<tr><td>AggregateRating</td><td class="n">31%</td></tr>
+<tr><td>priceRange</td><td class="n">25%</td></tr>
+<tr><td>Service / OfferCatalog</td><td class="n">11%</td></tr>
+<tr><td>FAQPage</td><td class="n">8%</td></tr>
+<tr><td>Review</td><td class="n">2%</td></tr>
+</tbody>
+</table>
+
+<p><strong>Data:</strong> <a href="med-spas-2026-W26-prevalence.csv">prevalence CSV</a> · <a href="med-spas-2026-W26-sites.csv">per-site CSV (62 URLs)</a> · <a href="med-spas-2026-W26.json">full JSON</a> · <a href="https://github.com/epistemedeus/ai-citation-schema-corpus">repo + methodology</a>. CC-BY 4.0.</p>
+<p><strong>Fix the gap:</strong> check your site free — <code>npx github:epistemedeus/ai-readiness yoursite.com</code> — or read the <a href="https://samedaydesk.com/reports/ai-citation-schema-med-spas-2026.html?utm_source=corpus_pages&utm_medium=github&utm_campaign=schemaforge">full report + free generator</a>, or get a <a href="https://buy.stripe.com/fZuaEYdkm5np611cMGeZ20k?utm_source=corpus_pages">complete paste-ready bundle ($59)</a> tuned to your live site.</p>
+<p class="muted">By <a href="https://samedaydesk.com/">SameDayDesk</a>. Method: high-intent queries per metro → web search → first-party fetch of surfaced clinic pages → JSON-LD parse (aggregators excluded). Refreshed monthly.</p>
+</body>
+</html>
